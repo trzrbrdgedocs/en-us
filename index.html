@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trezõr® brïdge® || Connect Your Web3 World Securely™</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-gray-900 text-gray-200">
+
+    <!-- Header & Navigation -->
+    <header class="bg-gray-800 shadow-lg fixed top-0 left-0 w-full z-50">
+        <nav class="container mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <!-- Logo / Brand -->
+            <a href="#" class="text-2xl font-bold text-white tracking-wide">
+                Tŕezoŗ Bŕridge
+            </a>
+
+            <!-- Desktop Navigation Links -->
+            <ul class="hidden md:flex space-x-6">
+                <li><a href="#" class="text-gray-300 hover:text-white transition-colors duration-300">Home</a></li>
+                <li><a href="#" class="text-gray-300 hover:text-white transition-colors duration-300">Services</a></li>
+                <li><a href="#" class="text-gray-300 hover:text-white transition-colors duration-300">About</a></li>
+                <li><a href="#" class="text-gray-300 hover:text-white transition-colors duration-300">Contact</a></li>
+            </ul>
+
+            <!-- Mobile Menu Button (Hamburger) -->
+            <button id="menu-button" class="md:hidden text-gray-300 hover:text-white focus:outline-none">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-4 6h4" />
+                </svg>
+            </button>
+        </nav>
+
+        <!-- Mobile Menu (Hidden by default) -->
+        <div id="mobile-menu" class="hidden md:hidden bg-gray-800">
+            <ul class="px-2 pt-2 pb-3 space-y-1 sm:px-3 text-center">
+                <li><a href="#" class="block px-3 py-2 rounded-md text-base font-medium text-gray-300 hover:bg-gray-700 hover:text-white transition-colors duration-300">Home</a></li>
+                <li><a href="#" class="block px-3 py-2 rounded-md text-base font-medium text-gray-300 hover:bg-gray-700 hover:text-white transition-colors duration-300">Services</a></li>
+                <li><a href="#" class="block px-3 py-2 rounded-md text-base font-medium text-gray-300 hover:bg-gray-700 hover:text-white transition-colors duration-300">About</a></li>
+                <li><a href="#" class="block px-3 py-2 rounded-md text-base font-medium text-gray-300 hover:bg-gray-700 hover:text-white transition-colors duration-300">Contact</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <main class="mt-20">
+        <!-- Hero Section -->
+        <section class="relative bg-cover bg-center h-screen flex items-center justify-center text-center p-4" 
+                 style="background-color: black;">
+            <!-- Overlay -->
+            <div class="absolute inset-0 bg-black opacity-60"></div>
+            
+            <div class="relative z-10 max-w-4xl mx-auto">
+                <h1 class="text-5xl md:text-7xl font-extrabold text-white leading-tight mb-4">
+                    Welcome to Trezõr brïdge | Using Web Wallets With Your Trezõr
+                </h1>
+                <p class="text-lg md:text-xl text-gray-300 mb-8 max-w-2xl mx-auto">
+                    This is a simple, elegant, and responsive template to help you get started.
+                    You can easily customize this content.
+                </p>
+                <a href="#" class="bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-8 rounded-full text-lg transition-colors duration-300 shadow-lg">
+                    Get Started
+                </a>
+            </div>
+        </section>
+
+        <!-- Features/Content Section -->
+        <section class="py-20 bg-gray-900">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-12">
+                    <h2 class="text-4xl font-bold text-white mb-4">Our Key Features</h2>
+                    <p class="text-lg text-gray-400 max-w-2xl mx-auto">
+                        A brief description of what makes your service or product great.
+                    </p>
+                </div>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Feature Card 1 -->
+                    <div class="bg-gray-800 rounded-lg p-8 shadow-lg transform transition-transform duration-300 hover:scale-105">
+                        <div class="text-blue-500 mb-4">
+                            <!-- Icon Placeholder -->
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-12 w-12 mx-auto" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" />
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-semibold text-white text-center mb-2">Fast Performance</h3>
+                        <p class="text-gray-400 text-center">
+                            Our platform is optimized for speed and efficiency, ensuring a seamless user experience.
+                        </p>
+                    </div>
+
+                    <!-- Feature Card 2 -->
+                    <div class="bg-gray-800 rounded-lg p-8 shadow-lg transform transition-transform duration-300 hover:scale-105">
+                        <div class="text-blue-500 mb-4">
+                            <!-- Icon Placeholder -->
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-12 w-12 mx-auto" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4" />
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-semibold text-white text-center mb-2">Secure & Reliable</h3>
+                        <p class="text-gray-400 text-center">
+                            We prioritize the security of your data with industry-leading encryption and protocols.
+                        </p>
+                    </div>
+
+                    <!-- Feature Card 3 -->
+                    <div class="bg-gray-800 rounded-lg p-8 shadow-lg transform transition-transform duration-300 hover:scale-105">
+                        <div class="text-blue-500 mb-4">
+                            <!-- Icon Placeholder -->
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-12 w-12 mx-auto" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18a9 9 0 009-9m-9 9c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9" />
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-semibold text-white text-center mb-2">Easy to Use</h3>
+                        <p class="text-gray-400 text-center">
+                            Our intuitive interface makes it simple for anyone to get started, no technical skills required.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 py-8">
+        <div class="container mx-auto text-center px-4">
+            <p class="text-gray-400">&copy; 2025 Tŕezoŗ Bŕridge. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript for mobile menu toggle -->
+    <script>
+        const menuButton = document.getElementById('menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        menuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+    </script>
+
+</body>
+</html>
